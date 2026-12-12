@@ -12,60 +12,9 @@ body{
     height: 100vh;
     z-index: -1;
     object-fit: cover;
-    
 }
 
-.background-video-qhd{
-    display: none;
-    position: fixed;
-    inset: 0;
-    width: 100vw;
-    height: 100vh;
-    z-index: -1;
-    object-fit: cover;
-    
-}
 
-.background-video-uhd{
-    display: none;
-    position: fixed;
-    inset: 0;
-    width: 100vw;
-    height: 100vh;
-    z-index: -1;
-    object-fit: cover;
-    
-}
-
-.background-video-mobile{
-    display: none;
-    position: fixed;
-    inset: 0;
-    width: 100vw;
-    height: 100vh;
-    z-index: -1;
-    object-fit: cover;
-}
-
-.background-video-qhd-mobile{
-    display: none;
-    position: fixed;
-    inset: 0;
-    width: 100vw;
-    height: 100vh;
-    z-index: -1;
-    object-fit: cover;
-}
-
-.background-video-uhd-mobile{
-    display: none;
-    position: fixed;
-    inset: 0;
-    width: 100vw;
-    height: 100vh;
-    z-index: -1;
-    object-fit: cover;
-}
 
 /* Style de l'écran de chargement
 - Fond noir en premier plan
@@ -222,14 +171,6 @@ main{
         min-height: 100vh;
     }
 
-    .background-video-fhd{
-        display: none;
-    }
-
-    .background-video-mobile{
-        display: block ;
-    }
-
     nav h3, .icon{
         font-size: 3rem;
     }
@@ -301,7 +242,7 @@ main{
         flex-direction: column;
         justify-content: space-between; 
 
-        background-image: url("assets/fond.png");
+        background-image: url("../assets/fond.png");
         background-repeat: no-repeat;
         background-size: cover;
         background-position: center;
@@ -323,7 +264,7 @@ main{
     
     body{
         
-        background-image: url("assets/fond.png");
+        background-image: url("../assets/fond.png");
         background-repeat: no-repeat;
         background-size: cover;
         background-position: center;
@@ -354,7 +295,7 @@ main{
         flex-direction: column;
         justify-content: space-between; 
 
-        background-image: url("assets/fond.png");
+        background-image: url("../assets/fond.png");
         background-repeat: no-repeat;
         background-size: cover;
         background-position: center;
@@ -387,7 +328,7 @@ main{
         flex-direction: column;
         justify-content: space-between; 
 
-        background-image: url("assets/fond.png");
+        background-image: url("../assets/fond.png");
         background-repeat: no-repeat;
         background-size: cover;
         background-position: center;
@@ -400,14 +341,6 @@ main{
 
     body{
         min-height: 100vh;
-    }
-
-    .background-video-fhd{
-        display: none;
-    }
-
-    .background-video-qhd-mobile{
-        display: block ;
     }
 
     nav h3, .icon{
@@ -481,13 +414,7 @@ main{
         justify-content: space-between; 
     }
 
-    .background-video-fhd{
-        display: none; 
-    }
-
-    .background-video-qhd{
-        display: block;
-    }
+    
 }
 
 @media screen and (width: 2560px) and (min-height: 1440px){
@@ -507,7 +434,7 @@ main{
         flex-direction: column;
         justify-content: space-between; 
 
-        background-image: url("assets/fond-portrait.png");
+        background-image: url("../assets/fond-portrait.png");
         background-repeat: no-repeat;
         background-size: cover;
         background-position: center;
@@ -592,7 +519,7 @@ main{
         flex-direction: column;
         justify-content: space-between; 
 
-        background-image: url("assets/fond.png");
+        background-image: url("../assets/fond.png");
         background-repeat: no-repeat;
         background-size: cover;
         background-position: center;
@@ -625,7 +552,7 @@ main{
         flex-direction: column;
         justify-content: space-between; 
 
-        background-image: url("assets/fond-portrait.png");
+        background-image: url("../assets/fond-portrait.png");
         background-repeat: no-repeat;
         background-size: cover;
         background-position: center;
@@ -709,7 +636,7 @@ main{
         flex-direction: column;
         justify-content: space-between; 
 
-        background-image: url("assets/fond-portrait.png");
+        background-image: url("../assets/fond-portrait.png");
         background-repeat: no-repeat;
         background-size: cover;
         background-position: center;
@@ -793,7 +720,7 @@ main{
         flex-direction: column;
         justify-content: space-between; 
 
-        background-image: url("assets/fond-portrait.png");
+        background-image: url("../assets/fond-portrait.png");
         background-repeat: no-repeat;
         background-size: cover;
         background-position: center;
@@ -877,7 +804,7 @@ main{
         flex-direction: column;
         justify-content: space-between; 
 
-        background-image: url("assets/fond-portrait.png");
+        background-image: url("../assets/fond-portrait.png");
         background-repeat: no-repeat;
         background-size: cover;
         background-position: center;
@@ -961,7 +888,7 @@ main{
         flex-direction: column;
         justify-content: space-between; 
 
-        background-image: url("assets/fond-portrait.png");
+        background-image: url("../assets/fond-portrait.png");
         background-repeat: no-repeat;
         background-size: cover;
         background-position: center;
@@ -1046,13 +973,7 @@ main{
         justify-content: space-between; 
     }
 
-    .background-video-fhd{
-        display: none; 
-    }
-
-    .background-video-uhd{
-        display: block;
-    }
+    
 }
 
 @media screen and (min-width: 2161px) and (max-width: 3839px){
@@ -1071,7 +992,7 @@ main{
         flex-direction: column;
         justify-content: space-between; 
 
-        background-image: url("assets/fond.png");
+        background-image: url("../assets/fond-portrait.png");
         background-repeat: no-repeat;
         background-size: cover;
         background-position: center;
@@ -1083,6 +1004,10 @@ main{
 
     hr{
         font-size: 2px;
+    }
+
+    .Title{
+        display: none;
     }
 }
 
@@ -1107,7 +1032,7 @@ main{
         justify-content: space-between; 
     
     
-        background-image: url("assets/fond.png");
+        background-image: url("../assets/fond.png");
         background-repeat: no-repeat;
         background-size: cover;
         background-position: center;

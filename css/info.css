@@ -43,64 +43,6 @@ footer, .RGPD{
     
 }
 
-.background-video-qhd{
-    display: none;
-    position: fixed;
-    top: 0;
-    left: 0;
-    width: 100vw;
-    height: 100vh;
-    z-index: -1;
-    object-fit: cover;
-    
-}
-
-.background-video-uhd{
-    display: none;
-    position: fixed;
-    top: 0;
-    left: 0;
-    width: 100vw;
-    height: 100vh;
-    z-index: -1;
-    object-fit: cover;
-    
-}
-
-.background-video-mobile{
-    display: none;
-    position: fixed;
-    top: 0;
-    left: 0;
-    width: 100vw;
-    height: 100vh;
-    z-index: -1;
-    object-fit: cover;
-}
-
-.background-video-qhd-mobile{
-    display: none;
-    position: fixed;
-    top: 0;
-    left: 0;
-    width: 100vw;
-    height: 100vh;
-    z-index: -1;
-    object-fit: cover;
-}
-
-.background-video-uhd-mobile{
-    display: none;
-    position: fixed;
-    top: 0;
-    left: 0;
-    width: 100vw;
-    height: 100vh;
-    z-index: -1;
-    object-fit: cover;
-}
-
-
 .purple_cave {
     position: fixed;
     width: 100vw;           
@@ -216,35 +158,11 @@ Z-index = 101 pour le situer par dessus le footer.
     cursor: pointer;
 }
 
-@media screen and (width: 1080px) and (height: 1920px){
-    .background-video-fhd{
-        display: none;
-    }
-    
-    .background-video-mobile{
-        display: block;
-    }
-}
-
-
-@media screen and (width: 1920px) and (height: 1080px){
-    .background-video-fhd{
-        display: block;
-    }
-}
 
 @media screen and (max-width: 1080px) and (not (height: 3840px)) and (not (height: 2160px)){
 
     body{
         background-color: rgb(194, 212, 225);
-    }
-
-    .background-video-fhd{
-        display: none;
-    }
-
-    .background-video-mobile{
-        display: block ;
     }
 
     nav h3, .icon{
@@ -293,7 +211,7 @@ Z-index = 101 pour le situer par dessus le footer.
         flex-direction: column;
         justify-content: space-between; 
 
-        background-image: url("assets/Info/white_background_image.png");
+        background-image: url("../assets/Info/white_background_image.png");
         background-repeat: no-repeat;
         background-size: cover;
         background-position: center;
@@ -315,7 +233,7 @@ Z-index = 101 pour le situer par dessus le footer.
     
     body{
         
-        background-image: url("assets/Info/white_background_image.png");
+        background-image: url("../assets/Info/white_background_image.png");
         background-repeat: no-repeat;
         background-size: cover;
         background-position: center;
@@ -324,33 +242,6 @@ Z-index = 101 pour le situer par dessus le footer.
 
 /* Media queries en QHD */
 
-@media screen and (max-width: 1080px) and (height: 2560px){
-    .background-video-fhd{
-        display: none;
-    }
-
-    .background-video-mobile{
-        display: none;
-    }
-
-    .background-video-qhd-mobile{
-        display: block;
-    }
-}
-
-
-@media screen and (width: 1440px) and (height: 2560px){
-    .background-video-fhd{
-        display: none;
-    }
-    .background-video-mobile{
-        display: none;
-    }
-
-    .background-video-qhd-mobile{
-        display: block;
-    }
-}
 
 @media screen and (min-width: 1920px) and (max-height: 1439px){
     
@@ -373,7 +264,7 @@ Z-index = 101 pour le situer par dessus le footer.
         flex-direction: column;
         justify-content: space-between; 
 
-        background-image: url("assets/Info/white_background_image.png");
+        background-image: url("../assets/Info/white_background_image.png");
         background-repeat: no-repeat;
         background-size: cover;
         background-position: center;
@@ -404,7 +295,7 @@ Z-index = 101 pour le situer par dessus le footer.
         flex-direction: column;
         justify-content: space-between; 
 
-        background-image: url("assets/Info/white_background_image_mobile.png");
+        background-image: url("../assets/Info/white_background_image_mobile.png");
         background-repeat: no-repeat;
         background-size: cover;
         background-position: center;
@@ -417,14 +308,6 @@ Z-index = 101 pour le situer par dessus le footer.
 
     body{
         background-color: rgb(194, 212, 225);
-    }
-
-    .background-video-fhd{
-        display: none;
-    }
-
-    .background-video-qhd-mobile{
-        display: block ;
     }
 
     nav h3, .icon{
@@ -473,13 +356,7 @@ Z-index = 101 pour le situer par dessus le footer.
         justify-content: space-between; 
     }
 
-    .background-video-fhd{
-        display: none; 
-    }
-
-    .background-video-qhd{
-        display: block;
-    }
+    
 }
 
 @media screen and (width: 2560px) and (min-height: 1440px){
@@ -499,20 +376,13 @@ Z-index = 101 pour le situer par dessus le footer.
         flex-direction: column;
         justify-content: space-between; 
 
-        background-image: url("assets/Info/white_background_image_mobile.png");
+        background-image: url("../assets/Info/white_background_image_mobile.png");
         background-repeat: no-repeat;
         background-size: cover;
         background-position: center;
     }
 
-    .background-video-fhd{
-        display: none;
-    }
-
-    .background-video-qhd{
-        display: block;
-    }
-
+    
     .Title{
         display: none;
     }
@@ -536,7 +406,7 @@ Z-index = 101 pour le situer par dessus le footer.
         flex-direction: column;
         justify-content: space-between; 
 
-        background-image: url("assets/Info/white_background_image.png");
+        background-image: url("../assets/Info/white_background_image.png");
         background-repeat: no-repeat;
         background-size: cover;
         background-position: center;
@@ -553,19 +423,7 @@ Z-index = 101 pour le situer par dessus le footer.
 
 /* Media queries en UHD */
 
-@media screen and (max-width: 1080px) and (height: 3840px){
-    .background-video-fhd{
-        display: none;
-    }
 
-    .background-video-mobile{
-        display: none;
-    }
-
-    .background-video-uhd-mobile{
-        display: block;
-    }
-}
 
 @media screen and (min-width: 1120px) and (max-width: 2559px) and (height: 2160px){
     html {
@@ -583,19 +441,13 @@ Z-index = 101 pour le situer par dessus le footer.
         flex-direction: column;
         justify-content: space-between; 
 
-        background-image: url("assets/Info/white_background_image_mobile.png");
+        background-image: url("../assets/Info/white_background_image_mobile.png");
         background-repeat: no-repeat;
         background-size: cover;
         background-position: center;
     }
 
-    .background-video-fhd{
-        display: none;
-    }
-
-    .background-video-uhd-mobile{
-        display: block ;
-    }
+    
 
     nav h3, .icon{
         font-size: 3rem;
@@ -642,7 +494,7 @@ Z-index = 101 pour le situer par dessus le footer.
         flex-direction: column;
         justify-content: space-between; 
 
-        background-image: url("assets/Info/white_background_image_mobile.png");
+        background-image: url("../assets/Info/white_background_image_mobile.png");
         background-repeat: no-repeat;
         background-size: cover;
         background-position: center;
@@ -652,13 +504,7 @@ Z-index = 101 pour le situer par dessus le footer.
         background-color: rgb(194, 212, 225);
     }
 
-    .background-video-fhd{
-        display: none;
-    }
-
-    .background-video-uhd-mobile{
-        display: block ;
-    }
+    
 
     nav h3, .icon{
         font-size: 3rem;
@@ -705,7 +551,7 @@ Z-index = 101 pour le situer par dessus le footer.
         flex-direction: column;
         justify-content: space-between; 
 
-        background-image: url("assets/Info/white_background_image_mobile.png");
+        background-image: url("../assets/Info/white_background_image_mobile.png");
         background-repeat: no-repeat;
         background-size: cover;
         background-position: center;
@@ -715,13 +561,6 @@ Z-index = 101 pour le situer par dessus le footer.
         background-color: rgb(194, 212, 225);
     }
 
-    .background-video-fhd{
-        display: none;
-    }
-
-    .background-video-uhd-mobile{
-        display: block ;
-    }
 
     .Title{
         display: none;
@@ -772,7 +611,7 @@ Z-index = 101 pour le situer par dessus le footer.
         flex-direction: column;
         justify-content: space-between; 
 
-        background-image: url("assets/Info/white_background_image.png");
+        background-image: url("../assets/Info/white_background_image.png");
         background-repeat: no-repeat;
         background-size: cover;
         background-position: center;
@@ -835,7 +674,7 @@ Z-index = 101 pour le situer par dessus le footer.
         flex-direction: column;
         justify-content: space-between; 
 
-        background-image: url("assets/Info/white_background_image_mobile.png");
+        background-image: url("../assets/Info/white_background_image_mobile.png");
         background-repeat: no-repeat;
         background-size: cover;
         background-position: center;
@@ -904,13 +743,6 @@ Z-index = 101 pour le situer par dessus le footer.
         justify-content: space-between; 
     }
 
-    .background-video-fhd{
-        display: none; 
-    }
-
-    .background-video-uhd{
-        display: block;
-    }
 }
 
 @media screen and (min-width: 2161px) and (max-width: 3839px){
@@ -929,7 +761,7 @@ Z-index = 101 pour le situer par dessus le footer.
         flex-direction: column;
         justify-content: space-between; 
 
-        background-image: url("assets/Info/white_background_image.png");
+        background-image: url("../assets/Info/white_background_image.png");
         background-repeat: no-repeat;
         background-size: cover;
         background-position: center;
@@ -965,7 +797,7 @@ Z-index = 101 pour le situer par dessus le footer.
         justify-content: space-between; 
     
     
-        background-image: url("assets/Info/white_background_image.png");
+        background-image: url("../assets/Info/white_background_image.png");
         background-repeat: no-repeat;
         background-size: cover;
         background-position: center;
