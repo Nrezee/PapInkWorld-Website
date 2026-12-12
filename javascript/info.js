@@ -1,4 +1,4 @@
-const R2_url = 'http://media.nurezee.com/'
+const R2_url = 'https://media.nurezee.com/'
 let musicIcon = window.document.querySelector(".fa-solid.fa-volume-xmark")
 const music = window.document.querySelector("#info_audio")
 let active = false
