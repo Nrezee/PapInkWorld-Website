@@ -1,3 +1,4 @@
+const R2_url = 'https://media.nurezee.com/'
 let musicIcon = window.document.querySelector(".fa-solid.fa-volume-xmark")
 const music = window.document.querySelector("#info_audio")
 let active = false
@@ -31,49 +32,49 @@ function ChangerVideoo(){
     const height = window.innerHeight
 
     if (width == 1080 && height == 1920){
-        temp_videoo = '../assets/Info/fondvideo_blanc_mobile_FHD.mp4'
+        temp_videoo = R2_url + 'fondvideo_blanc_mobile_FHD.mp4'
     }
     else if (width == 1920 && height == 1080) {
-        temp_videoo = '../assets/Info/fondvideo_blanc_FHD.mp4'
+        temp_videoo = R2_url + 'fondvideo_blanc_FHD.mp4'
     }
     else if (width <= 1080 && height != 3840 && height != 2160){
-        temp_videoo = '../assets/Info/fondvideo_blanc_mobile_FHD.mp4'
+        temp_videoo = R2_url + 'fondvideo_blanc_mobile_FHD.mp4'
     }
     else if (width <= 1080 && height == 2560){
-        temp_videoo = '../assets/Info/fondvideo_blanc_mobile_QHD.mp4'
+        temp_videoo = R2_url + 'fondvideo_blanc_mobile_QHD.mp4'
     }
     else if (width == 1440 && height == 2560){
-        temp_videoo = '../assets/Info/fondvideo_blanc_mobile_QHD.mp4'
+        temp_videoo = R2_url + 'fondvideo_blanc_mobile_QHD.mp4'
     }
     else if (width <= 1440 && height == 1440){
-        temp_videoo = '../assets/Info/fondvideo_blanc_mobile_QHD.mp4'
+        temp_videoo = R2_url + 'fondvideo_blanc_mobile_QHD.mp4'
     }
     else if (width == 2560 && height <= 1440){
-        temp_videoo = '../assets/Info/fondvideo_blanc_QHD.mp4'
+        temp_videoo = R2_url + 'fondvideo_blanc_QHD.mp4'
     }
     else if (width == 2560 && height >= 1440){
-        temp_videoo = '../assets/Info/fondvideo_blanc_QHD.mp4'
+        temp_videoo = R2_url + 'fondvideo_blanc_QHD.mp4'
     }
     else if (width <= 1080 && height == 3840){
-        temp_videoo = '../assets/Info/fondvideo_blanc_mobile_UHD.mp4'
+        temp_videoo = R2_url + 'fondvideo_blanc_mobile_UHD.mp4'
     }
     else if (width >= 1120 && width <= 2559 && height == 2160){
-        temp_videoo = '../assets/Info/fondvideo_blanc_mobile_UHD.mp4'
+        temp_videoo = R2_url + 'fondvideo_blanc_mobile_UHD.mp4'
     }
     else if (width >= 980 && width <= 1119 && height == 2160){
-        temp_videoo = '../assets/Info/fondvideo_blanc_mobile_UHD.mp4'
+        temp_videoo = R2_url + 'fondvideo_blanc_mobile_UHD.mp4'
     }
     else if ( width <= 979 && height == 2160){
-        temp_videoo = '../assets/Info/fondvideo_blanc_mobile_UHD.mp4'
+        temp_videoo = R2_url + 'fondvideo_blanc_mobile_UHD.mp4'
     }
     else if (width == 3840){
-        temp_videoo = '../assets/Info/fondvideo_blanc_UHD.mp4'
+        temp_videoo = R2_url + 'fondvideo_blanc_UHD.mp4'
     }
     else if (width == 2160 && height == 3840){
-        temp_videoo = '../assets/Info/fondvideo_blanc_mobile_UHD.mp4'
+        temp_videoo = R2_url + 'fondvideo_blanc_mobile_UHD.mp4'
     }
     else{
-        temp_videoo = '../assets/Info/fondvideo_blanc_FHD.mp4'
+        temp_videoo = R2_url + 'fondvideo_blanc_FHD.mp4'
     }
 
     if (fond_videoo.getAttribute('src') !== temp_videoo){
