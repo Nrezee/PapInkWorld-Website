@@ -1,6 +1,6 @@
 {
     "nom" : "PapInkWorld",
     "version" : 0.80,
-    "log" : 1.00,
-    "text" : "First release available for the Launcher."
+    "log" : 1.01,
+    "text" : "Logs are now saved inside the local SQLite DB."
 }
