@@ -1,7 +1,7 @@
 # Hello guys 👋
 ## Welcome to PapInkWorld official website.
 
-### Before navigating on it, please read the [Terms of Use](`https://papinkworld.nurezee.com`).
+### Before navigating on it, please read the [Terms of Use](https://papinkworld.nurezee.com).
 
 ## What is this website made for ? 
 
